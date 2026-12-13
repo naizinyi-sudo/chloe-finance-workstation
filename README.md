@@ -272,6 +272,16 @@ The program code (not your data) is saved in a **public** GitHub repository, as 
   2. `git commit -m "describe the change"`
   3. `git push`
 
+## 6f. Public showcase page (GitHub Pages)
+
+<https://naizinyi-sudo.github.io/chloe-finance-workstation/> is a free public web page, safe to share with anyone.
+- **What it does:** runs the app's own tested calculation engine (simulator, DSR, SME, CTOS/CCRIS, WhatsApp drafts) in the browser, in EN / 中文.
+- **What it uses:** **synthetic [SAMPLE] data only.** No server, no login, nothing saved or sent.
+- **Source:** the `demo/` folder.
+- **To update it after a change:**
+  1. Run `npx vite build --config demo/vite.config.ts`.
+  2. Publish the contents of `demo/dist` (plus an empty `.nojekyll` file) to the `gh-pages` branch. Or ask me to do it.
+
 ## 7. Phase 1 test results (12 Dec 2026, run on a throwaway test copy, then deleted)
 
 | Test | Result |
