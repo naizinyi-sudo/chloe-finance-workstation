@@ -1,0 +1,20 @@
+node_modules/
+.next/
+out/
+.env
+.env.local
+.env.*.local
+backups/
+# never upload data, backups or logins (customer data lives outside this folder anyway)
+DEMO-LOGIN.txt
+MY-LINKS.txt
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.cfwbak
+*.cfwbak.part
+.claude/settings.local.json
+*.log
+next-env.d.ts
+tsconfig.tsbuildinfo

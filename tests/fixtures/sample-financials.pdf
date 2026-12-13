@@ -1,0 +1,62 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2099 >>
+stream
+BT /F1 9 Tf 40 800 Td 12 TL
+(SAMPLE ONLY - SYNTHETIC FINANCIAL STATEMENTS) Tj T*
+([SAMPLE] Harimau Trading Sdn Bhd) Tj T*
+(Statement of profit or loss for the financial year ended 31 December 2025) Tj T*
+(                                   Note        2025 RM        2024 RM) Tj T*
+(Revenue                              4      4,620,000      4,200,000) Tj T*
+(Cost of sales                              \(3,650,000\)    \(3,276,000\)) Tj T*
+(Gross profit                                  970,000        924,000) Tj T*
+(Administrative expenses                      \(650,000\)      \(610,000\)) Tj T*
+(Depreciation                                  \(95,000\)       \(85,000\)) Tj T*
+(Finance costs                         5       \(70,000\)       \(64,000\)) Tj T*
+(Profit before taxation                        155,000        165,000) Tj T*
+(Taxation                              6       \(37,200\)       \(39,600\)) Tj T*
+(Profit for the financial year                 117,800        125,400) Tj T*
+() Tj T*
+(Statement of financial position as at 31 December 2025) Tj T*
+(Cash and bank balances                         95,000        180,000) Tj T*
+(Trade receivables                           1,180,000        820,000) Tj T*
+(Inventories                                   760,000        640,000) Tj T*
+(Total current assets                        2,100,000      1,700,000) Tj T*
+(Total non-current assets                    1,050,000        950,000) Tj T*
+(Total assets                                3,150,000      2,650,000) Tj T*
+(Trade payables                                700,000        520,000) Tj T*
+(Total current liabilities                   1,350,000        900,000) Tj T*
+(Total non-current liabilities                 760,000        700,000) Tj T*
+(Total liabilities                           2,110,000      1,600,000) Tj T*
+(Total equity                                1,040,000      1,050,000) Tj T*
+() Tj T*
+(Net cash \(used in\)/generated from operating activities   \(35,000\)   210,000) Tj T*
+(Purchase of property, plant and equipment   \(195,000\)      \(150,000\)) Tj T*
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002392 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2460
+%%EOF
