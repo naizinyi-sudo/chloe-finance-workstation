@@ -261,6 +261,17 @@ A **separate copy** of the app, for showing others. It has its own data folder (
   `$env:DATA_DIR="$env:LOCALAPPDATA\ChloeFinanceWorkstation-Demo"; $env:DEMO_MODE='1'; npx next start -H 127.0.0.1 -p 3200`
   Then turn the link back on: `tailscale funnel --bg --https=8443 http://127.0.0.1:3200`
 
+## 6e. Code on GitHub
+
+The program code (not your data) is saved in a **public** GitHub repository, as you chose. The link is in `MY-LINKS.txt`.
+- **What's on GitHub:** only code, docs and synthetic test files.
+- **What's never on GitHub:** customer data, documents, reports and backups (they live in `%LOCALAPPDATA%`, outside this folder), and `DEMO-LOGIN.txt` / `MY-LINKS.txt` (listed in `.gitignore`).
+- **Because it is public,** never put a password, API key or customer detail into any file in this folder.
+- **To save changes to GitHub after an update** (PowerShell in this folder):
+  1. `git add -A`
+  2. `git commit -m "describe the change"`
+  3. `git push`
+
 ## 7. Phase 1 test results (12 Dec 2026, run on a throwaway test copy, then deleted)
 
 | Test | Result |
